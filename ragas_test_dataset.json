@@ -1,0 +1,62 @@
+[
+  {
+    "question": "List all employees working in the Paint Shop department.",
+    "ground_truth": "Query should retrieve employees where DEPARTMENT_CODE = '1111' (PAINT SHOP) from the relevant employee and department tables."
+  },
+  {
+    "question": "Which employees are currently receiving JIT allowance?",
+    "ground_truth": "Query should retrieve employees who have an earning entry with EARNING_CODE = 'E06' (JIT ALLOWANCE) in the earnings or payroll transaction table."
+  },
+  {
+    "question": "Show all active departments in the factory.",
+    "ground_truth": "Query should retrieve departments from DEPARTMENT_MASTER where DEPARTMENT_STATUS = 'Y' (ACTIVE)."
+  },
+  {
+    "question": "How many employees work in the Production department type?",
+    "ground_truth": "Query should count employees in DEPARTMENT_MASTER where DEPARTMENT_TYPE = 'P' (PRODUCTION)."
+  },
+  {
+    "question": "List all employees who receive Heat Allowance.",
+    "ground_truth": "Query should retrieve employees where HEAT_FLAG = 'Y' or where EARNING_CODE = 'E12' (Heat Allow.) is present in their payroll record."
+  },
+  {
+    "question": "Find all employees in the Maintenance department.",
+    "ground_truth": "Query should retrieve employees where DEPARTMENT_TYPE = 'M' (MAINTENANCE) from DEPARTMENT_MASTER joined with the employee table."
+  },
+  {
+    "question": "Which employees are eligible for Vitamin Allowance?",
+    "ground_truth": "Query should retrieve employees where VITAMIN_FLAG = 'Y' from the relevant employee master or payroll table."
+  },
+  {
+    "question": "List all employees who use company transport.",
+    "ground_truth": "Query should retrieve employees where TRANSPORT_FLAG = 'Y' from the employee or payroll master table."
+  },
+  {
+    "question": "Show all employees working in the Engine Assembly department.",
+    "ground_truth": "Query should retrieve employees where DEPARTMENT_CODE = '1112' (ENGINE ASSY) from the department and employee tables."
+  },
+  {
+    "question": "Which employees receive Attendance Incentive in their payroll?",
+    "ground_truth": "Query should retrieve employees who have an earning entry with EARNING_CODE = 'E14' (ATTENDANCE INCENTIVE) in their payroll record."
+  },
+  {
+    "question": "List all inactive departments.",
+    "ground_truth": "Query should retrieve records from DEPARTMENT_MASTER where DEPARTMENT_STATUS = 'N' (INACTIVE)."
+  },
+  {
+    "question": "How many employees are in the Tool Room Planning department?",
+    "ground_truth": "Query should count employees where DEPARTMENT_CODE = '4101' (TOOL ROOM PLANNING) from the relevant tables."
+  },
+  {
+    "question": "Show employees who receive Shift Allowance.",
+    "ground_truth": "Query should retrieve employees who have EARNING_CODE = 'E09' (SHIFT ALLOWANCE) in their payroll or earnings table."
+  },
+  {
+    "question": "Which employees work in the Quality Control Manufacturing section?",
+    "ground_truth": "Query should retrieve employees where DEPARTMENT_CODE = '2101' (Q C -MFG) from the department and employee tables."
+  },
+  {
+    "question": "List all employees in the Commercial department category.",
+    "ground_truth": "Query should retrieve employees where DEPARTMENT_TYPE = 'C' (COMMERCIAL) from DEPARTMENT_MASTER joined with the employee table."
+  }
+]
